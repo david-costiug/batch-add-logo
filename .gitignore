@@ -1,0 +1,25 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project specific - don't commit user images
+photos/*
+!photos/.gitkeep
+photos_with_logo/*
+!photos_with_logo/.gitkeep
